@@ -6,6 +6,8 @@ const contact = {
 };
 const cvUrl = "public/documents/CV_Ibrahim_HANNA_IA_Data.pdf";
 const certifications = [
+  { issuer: "IBM · Coursera · 2026", title: "Introduction to Big Data with Spark and Hadoop" },
+  { issuer: "DeepLearning.AI & Stanford · Coursera · 2026", title: "Supervised Machine Learning: Regression and Classification" },
   { issuer: "IBM · Credly · 2024", title: "Machine Learning with Python", url: "https://www.credly.com/badges/396446ea-ff92-4125-865a-d381164e0251" },
   { issuer: "University of Michigan · Coursera · mai 2024", title: "Programming for Everybody (Getting Started with Python)" },
   { issuer: "EPFL · Coursera · janvier 2024", title: "Introduction à la programmation orientée objet (en C++)" },
@@ -57,7 +59,7 @@ const featuredExperience = experienceList?.querySelector(".experience-featured")
 if (experienceList && featuredExperience) {
   const currentRole = document.createElement("article");
   currentRole.className = "experience-item";
-  currentRole.innerHTML = '<div class="experience-meta"><span class="experience-index">01</span><span>CDI · 08/2026 — PRÉSENT</span></div><div class="experience-main"><div class="experience-title"><div><p class="eyebrow">Data &amp; IA Engineer</p><h3>Capgemini Engineering</h3><p class="experience-location">Casablanca, Maroc</p></div></div><p class="experience-description">Conception et optimisation de pipelines d’intégration de données.</p><div class="experience-points"><span>Automatisation des flux de données et tableaux de bord décisionnels pour les équipes métier</span><span>Contrôle de la qualité, de la fiabilité et de la gouvernance des données</span><span>Évolution de la plateforme du PFE en outil interne : en test interne, après un accord de principe des équipes Capgemini France et Maroc</span></div><div class="inline-tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Excel</span></div></div>';
+  currentRole.innerHTML = '<div class="experience-meta"><span class="experience-index">01</span><span>08/2026 — PRÉSENT</span></div><div class="experience-main"><div class="experience-title"><div><p class="eyebrow">Data &amp; IA Engineer</p><h3>Capgemini Engineering</h3><p class="experience-location">Casablanca, Maroc</p></div></div><p class="experience-description">Conception et optimisation de pipelines d’intégration de données.</p><div class="experience-points"><span>Automatisation des flux de données et tableaux de bord décisionnels pour les équipes métier</span><span>Contrôle de la qualité, de la fiabilité et de la gouvernance des données</span><span>Évolution de la plateforme du PFE en outil interne : en test interne, après un accord de principe des équipes Capgemini France et Maroc</span></div><div class="inline-tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Excel</span></div></div>';
   experienceList.insertBefore(currentRole, featuredExperience);
 
   const pfeDate = featuredExperience.querySelector(".experience-meta span:last-child");
@@ -231,7 +233,7 @@ const profileCopy = document.querySelector(".profile-copy");
 if (profileCopy) {
   const paragraphs = [
     "Ingénieur en Génie Informatique (parcours MIAGE, EMSI Casablanca) et Data & IA Engineer chez Capgemini Engineering, je travaille sur toute la chaîne de la donnée : nettoyage, pipelines ETL, entrepôts de données, business intelligence et IA appliquée.",
-    "Mon PFE m’a permis de concevoir une plateforme prédictive d’aide à la décision qui combine machine learning, LLM et pipelines de données pour des programmes automobiles Stellantis. Mes projets académiques couvrent aussi le data engineering et la BI (entrepôt de données, Power BI), le RAG, la détection de fraude et la vision par ordinateur.",
+    "Mon PFE m’a permis de concevoir une plateforme prédictive d’aide à la décision qui combine machine learning, LLM et pipelines de données pour des programmes automobiles. Mes projets académiques couvrent aussi le data engineering et la BI (entrepôt de données, Power BI), le RAG, la détection de fraude et la vision par ordinateur.",
     "Je souhaite approfondir en Master 2 l’informatique décisionnelle, l’aide à la décision et l’IA appliquée, pour concevoir des solutions data et IA au service de la décision, puis évoluer vers le pilotage de projets data et IA.",
   ];
   profileCopy.replaceChildren(...paragraphs.map((text) => {
@@ -263,7 +265,7 @@ if (featuredExperience) {
   const description = featuredExperience.querySelector(".experience-description");
   if (pfeType) pfeType.textContent = "Stagiaire Data & Intelligence Artificielle";
   if (projectName) projectName.textContent = "PDE — Predictive Delay Engine";
-  if (description) description.textContent = "Plateforme prédictive d’aide à la décision pour le suivi des risques projets de programmes automobiles Stellantis.";
+  if (description) description.textContent = "Plateforme prédictive d’aide à la décision pour le suivi des risques projets de programmes automobiles.";
   const contributions = [
     "Prototype de modèle de prédiction des retards de jalons (Random Forest, scikit-learn), puis conception d’un score de risque interprétable",
     "Intégration d’un LLM (Generative Engine, IA interne de Capgemini, après un prototype local avec Ollama) pour générer recommandations et rapports : prompt engineering et validation des sorties",
