@@ -22,9 +22,9 @@ const certifications = [
 ];
 const projectDetails = {
   pde: {
-    problem: "Dans les programmes automobiles, les informations projet sont dispersées : il devient difficile d’anticiper les retards de jalons et de prioriser les points durs.",
-    role: "Prototype d’un modèle de prédiction des retards (Random Forest), conception d’un score de risque interprétable, intégration de LLM pour générer recommandations et rapports, pipeline d’ingestion automatisé et tableau de bord.",
-    result: "Une plateforme prédictive qui centralise les données projet, classe les risques et propose des actions aux managers, avec une couche IA générative : Generative Engine, l’IA interne de Capgemini, après un prototype local avec Ollama.",
+    problem: "Dans les programmes automobiles, les informations sont dispersées (fichiers Excel, checklists, e-mails, Teams, points durs) : il devient difficile d’identifier les risques, de suivre les pièces, de tenir les jalons et de prioriser les actions.",
+    role: "Conception de bout en bout : centralisation des données projets, vues Manager et Consultant, priorisation des actions par règles métier et score de risque interprétable (après un prototype Random Forest), et Copilote PDE, un assistant conversationnel connecté à Generative Engine, l’IA interne de Capgemini, après un prototype Ollama.",
+    result: "Une plateforme intelligente d’aide au pilotage qui transforme les données opérationnelles en informations décisionnelles : quel projet demande l’attention du manager, que doit faire le consultant aujourd’hui, quels risques menacent les jalons. Le Copilote explique les situations sans décider à la place des responsables.",
   },
   rag: {
     problem: "Comment retrouver rapidement une information fiable dans un grand volume de documents métiers, sans lire chaque document ?",
@@ -233,7 +233,7 @@ const profileCopy = document.querySelector(".profile-copy");
 if (profileCopy) {
   const paragraphs = [
     "Ingénieur en Génie Informatique (parcours MIAGE, EMSI Casablanca) et Data & IA Engineer chez Capgemini Engineering, je travaille sur toute la chaîne de la donnée : nettoyage, pipelines ETL, entrepôts de données, business intelligence et IA appliquée.",
-    "Mon PFE m’a permis de concevoir une plateforme prédictive d’aide à la décision qui combine machine learning, LLM et pipelines de données pour des programmes automobiles. Mes projets académiques couvrent aussi le data engineering et la BI (entrepôt de données, Power BI), le RAG, la détection de fraude et la vision par ordinateur.",
+    "Mon PFE m’a permis de concevoir une plateforme intelligente d’aide au pilotage des projets automobiles, qui transforme les données opérationnelles en informations décisionnelles en combinant règles métier et IA. Mes projets académiques couvrent aussi le data engineering et la BI (entrepôt de données, Power BI), le RAG, la détection de fraude et la vision par ordinateur.",
     "Je souhaite approfondir en Master 2 l’informatique décisionnelle, l’aide à la décision et l’IA appliquée, pour concevoir des solutions data et IA au service de la décision, puis évoluer vers le pilotage de projets data et IA.",
   ];
   profileCopy.replaceChildren(...paragraphs.map((text) => {
@@ -265,7 +265,7 @@ if (featuredExperience) {
   const description = featuredExperience.querySelector(".experience-description");
   if (pfeType) pfeType.textContent = "Stagiaire Data & Intelligence Artificielle";
   if (projectName) projectName.textContent = "PDE — Predictive Delay Engine";
-  if (description) description.textContent = "Plateforme prédictive d’aide à la décision pour le suivi des risques projets de programmes automobiles.";
+  if (description) description.textContent = "Plateforme intelligente d’aide au pilotage des projets automobiles, pour les consultants et les managers.";
   const contributions = [
     "Prototype de modèle de prédiction des retards de jalons (Random Forest, scikit-learn), puis conception d’un score de risque interprétable",
     "Intégration d’un LLM (Generative Engine, IA interne de Capgemini, après un prototype local avec Ollama) pour générer recommandations et rapports : prompt engineering et validation des sorties",
@@ -335,9 +335,9 @@ if (projectGrid) {
 }
 const projectCopy = {
   pde: {
-    type: "PFE · MACHINE LEARNING · LLM · AGENTS",
+    type: "PFE · AIDE AU PILOTAGE · RÈGLES MÉTIER · IA",
     title: "PDE — Predictive Delay Engine",
-    description: "Anticiper les retards de jalons, prioriser les risques et générer des recommandations avec des LLM.",
+    description: "Transformer les données projets en décisions : quel projet surveiller, quoi faire aujourd’hui, quels risques menacent les jalons.",
   },
   rag: {
     type: "IA GÉNÉRATIVE · RAG · RECHERCHE SÉMANTIQUE",
