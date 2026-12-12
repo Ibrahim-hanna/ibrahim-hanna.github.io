@@ -59,7 +59,7 @@ const featuredExperience = experienceList?.querySelector(".experience-featured")
 if (experienceList && featuredExperience) {
   const currentRole = document.createElement("article");
   currentRole.className = "experience-item";
-  currentRole.innerHTML = '<div class="experience-meta"><span class="experience-index">01</span><span>08/2026 — PRÉSENT</span></div><div class="experience-main"><div class="experience-title"><div><p class="eyebrow">Data &amp; IA Engineer</p><h3>Capgemini Engineering</h3><p class="experience-location">Casablanca, Maroc</p></div></div><p class="experience-description">Conception et optimisation de pipelines d’intégration de données.</p><div class="experience-points"><span>Automatisation des flux de données et tableaux de bord décisionnels pour les équipes métier</span><span>Contrôle de la qualité, de la fiabilité et de la gouvernance des données</span><span>Évolution de la plateforme du PFE en outil interne : en test interne, après un accord de principe des équipes Capgemini France et Maroc</span></div><div class="inline-tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Excel</span></div></div>';
+  currentRole.innerHTML = '<div class="experience-meta"><span class="experience-index">01</span><span>08/2026 — PRÉSENT</span></div><div class="experience-main"><div class="experience-title"><div><p class="eyebrow">Data &amp; IA Engineer</p><h3>MG2 Engineering (Capgemini Engineering)</h3><p class="experience-location">Casablanca, Maroc</p></div></div><p class="experience-description">Conception et optimisation de pipelines d’intégration de données.</p><div class="experience-points"><span>Automatisation des flux de données et tableaux de bord décisionnels pour les équipes métier</span><span>Contrôle de la qualité, de la fiabilité et de la gouvernance des données</span><span>Évolution de la plateforme du PFE en outil interne : en test interne, après un accord de principe des équipes Capgemini France et Maroc</span></div><div class="inline-tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Excel</span></div></div>';
   experienceList.insertBefore(currentRole, featuredExperience);
 
   const pfeDate = featuredExperience.querySelector(".experience-meta span:last-child");
@@ -102,7 +102,7 @@ if (heroHeading && !document.querySelector(".hero-portrait")) {
 }
 const heroLead = document.querySelector(".hero-lead");
 if (heroLead) {
-  heroLead.textContent = "Data & IA Engineer chez Capgemini Engineering, je conçois des solutions data et IA au service de la décision : pipelines de données, tableaux de bord, machine learning et LLM.";
+  heroLead.textContent = "Data & IA Engineer chez MG2 Engineering (Capgemini Engineering), je conçois des solutions data et IA au service de la décision : pipelines de données, tableaux de bord, machine learning et LLM.";
 }
 const heroGoal = document.createElement("div");
 heroGoal.className = "hero-goal";
@@ -232,7 +232,7 @@ if (profileTitle) {
 const profileCopy = document.querySelector(".profile-copy");
 if (profileCopy) {
   const paragraphs = [
-    "Ingénieur en Génie Informatique (parcours MIAGE, EMSI Casablanca) et Data & IA Engineer chez Capgemini Engineering, je travaille sur toute la chaîne de la donnée : nettoyage, pipelines ETL, entrepôts de données, business intelligence et IA appliquée.",
+    "Ingénieur en Génie Informatique (parcours MIAGE, EMSI Casablanca) et Data & IA Engineer chez MG2 Engineering (Capgemini Engineering), je travaille sur toute la chaîne de la donnée : nettoyage, pipelines ETL, entrepôts de données, business intelligence et IA appliquée.",
     "Mon PFE m’a permis de concevoir une plateforme intelligente d’aide au pilotage des projets automobiles, qui transforme les données opérationnelles en informations décisionnelles en combinant règles métier et IA. Mes projets académiques couvrent aussi le data engineering et la BI (entrepôt de données, Power BI), le RAG, la détection de fraude et la vision par ordinateur.",
     "Je souhaite approfondir en Master 2 l’informatique décisionnelle, l’aide à la décision et l’IA appliquée, pour concevoir des solutions data et IA au service de la décision, puis évoluer vers le pilotage de projets data et IA.",
   ];
@@ -416,7 +416,7 @@ if (objectiveInner) {
   objectiveInner.querySelector(".objective-tags")?.remove();
   const objectives = [
     ["01", "Objectif académique", "Master 2 Data, Décision & IA", "Informatique décisionnelle, aide à la décision et IA appliquée, en formation initiale."],
-    ["02", "Ce que j’apporte", "Une expérience concrète de la data et de l’IA appliquée", "Pipelines de données, BI, aide à la décision et LLM en contexte industriel chez Capgemini Engineering."],
+    ["02", "Ce que j’apporte", "Une expérience concrète de la data et de l’IA appliquée", "Pipelines de données, BI, aide à la décision et LLM en contexte industriel chez MG2 Engineering (Capgemini Engineering)."],
     ["03", "À plus long terme", "Pilotage de projets data et IA", "Ingénieur Data & IA, puis chef de projet data et IA"],
   ];
   const grid = document.createElement("div");
